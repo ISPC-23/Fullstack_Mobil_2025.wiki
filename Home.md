@@ -12,7 +12,7 @@ Tienda Full - Venta de bicicletas
 * **Beltramone Mateo** - (_Developer_)
 
 
-## Acceso a la documentación compartida del Proyecto en sus versiones Web y Mobil:
+## Acceso a la documentación del Proyecto en sus versiones Web y Mobil:
 
 - [Documentación del Proyecto](https://github.com/ISPC-23/Fullstack_Web_2025/wiki)
 
