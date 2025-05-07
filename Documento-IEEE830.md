@@ -6,21 +6,21 @@ Proyecto: Aplicación mobile de E-commerce para bicicletería "Tienda Full"
 
 ***
 
-## Ficha del documento
+# Ficha del documento
 
 |  Fecha  | Revisión | Autor | Verificado dep. Calidad |
 |---------|----------|-------|-------------------------| 
 | 17/04/25 |  1.0.0   | Barletta, Blasiche, Beltramone, Cabrera, Gillini, Krenn| ✔️ | 
 
-## 1. Introducción
+# 1. Introducción
 
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de información para la app mobile de un ecommerce de bicicletas (Tienda Full). Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
 
-### 1.1 Propósito
+## 1.1 Propósito
 
 El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema web e-commerce que permitirá al usuario registrarse en el sitio, navegar por un catálogo, seleccionar productos para realizar el pedido.
 
-### 1.2 Alcance
+## 1.2 Alcance
 
 **Inclusiones en el Alcance**:
 
@@ -45,7 +45,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
    - La app será un catálogo vía app para que el usuario pueda realizar compra, no se incluye un módulo para administrar. 
    - Esta gestión se realizará desde otra aplicación web (desarrollada el cuatrimestre pasado) donde el admin podrá a través de un panel hacer el ABM
 
-### 1.3 Personal involucrado
+## 1.3 Personal involucrado
 
 <table>
   <thead>
@@ -103,7 +103,7 @@ El presente documento tiene como propósito definir las especificaciones funcion
   </tbody>
 <table>
 
-### 1.4 Definiciones, acrónimos y abreviaturas
+## 1.4 Definiciones, acrónimos y abreviaturas
 
 <table>
   <thead>
@@ -144,13 +144,13 @@ El presente documento tiene como propósito definir las especificaciones funcion
   </tbody>
 <table>
 
-### 1.5 Referencias
+## 1.5 Referencias
 
 |  Título del documento  | Referencia | 
 |------------------------|------------| 
 | Standard IEEE 830 - 1998 |  IEEE    | 
 
-### 1.6 Resumen
+## 1.6 Resumen
 
 Este documento se divide en varias secciones para proporcionar una comprensión completa de la Especificación de Requisitos de Software (ERS) para el proyecto del "Aplicación móvil 'Tienda Full'". A continuación, se presenta un resumen breve de las secciones principales:
 
@@ -160,19 +160,19 @@ Este documento se divide en varias secciones para proporcionar una comprensión 
 
 - **Sección 3: Requisitos Específicos**: Aquí se definen los requisitos específicos que el sistema debe satisfacer. Esto incluye detalles de historias de usuarios (US) y requisitos específicos para diferentes fases o iteraciones del proyecto.
 
-## 2. Descripción general
+# 2. Descripción general
 
-### 2.1 Perspectiva del producto
+## 2.1 Perspectiva del producto
 
 El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/mobile, lo que garantizará su acceso y utilización de manera rápida y eficaz a través de una apk nativa para equipos que usen el SO Android en versiones 5.0 o superiores.
 
-### 2.2 Características de los usuarios
+## 2.2 Características de los usuarios
 
 |  Tipo de usuario  | Formación | Actividades | 
 |-------------------|-----------|-------------| 
 | Cliente           | Uso de apps | Visualización del catálogo, elección de productos, comprar de los mismos, etc. |
 
-### 2.3 Restricciones
+## 2.3 Restricciones
 
 - **Lenguajes y tecnologías**:
   - Java
@@ -195,9 +195,9 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
   - La aplicación puede manejar hasta 1000 usuarios concurrentes sin degradación del rendimiento.
   - Tiempo de carga de las páginas del catálogo y carrito de compras no superior a 3 segundos en una conexión promedio.
 
-## 3. Requisitos específicos
+# 3. Requisitos específicos
 
-### 3.1 Requisitos Funcionales
+## 3.1 Requisitos Funcionales
 
 1. **Registro de Usuario**:
    - El sistema permitirá a los nuevos usuarios registrarse proporcionando información básica como nombre, correo electrónico y contraseña.
@@ -230,7 +230,7 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
    - El diseño debe ser adaptable a diferentes tamaños de pantalla, resoluciones y posiciones (landscape y portrait).
 
 
-### 3.2 Requisitos No Funcionales
+## 3.2 Requisitos No Funcionales
 
 1. **Rendimiento**:
    - **Capacidad de respuesta**: El sistema debe responder a cualquier interacción del usuario en menos de 2 segundos.
@@ -252,11 +252,11 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
    - **Documentación**: El código del sistema debe estar bien documentado para facilitar el mantenimiento y futuras actualizaciones.
    - **Modularidad**: El diseño del sistema debe permitir la adición de nuevas funcionalidades con un mínimo impacto en el código existente.
 
-### 3.3 Product Backlog
+# 4. Product Backlog
 
-[Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1JdPIkt9fSdkTc84xmPQ4llDX9_u1-tUj/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true)
+[Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1JdPIkt9fSdkTc84xmPQ4llDX9_u1-tUj/edit?usp=drive_link&ouid=101591137978457647779&rtpof=true&sd=true)
 
-### 3.4 Sprints
+# 5. Sprints
 
 <table>
   <tbody>
@@ -274,7 +274,7 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 29/8</td>
+      <td>Cierre semana 21/04/2025</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
@@ -291,7 +291,7 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td><a href="" target="_blank">Acceso al sprint backlog</a></td>
+      <td><a href="https://docs.google.com/spreadsheets/d/15w95D1SHaOGjGS4LCbU1ZW9yIst-yWTr/edit?usp=drive_link&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -299,7 +299,7 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 18/09</td>
+      <td>Cierre semana 12/05/25</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
@@ -316,7 +316,7 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td><a href="" target="_blank">Acceso al sprint backlog</a></td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1Er0NlJrM5iQUvoIV5xsin-yt8LmbU6jK/edit?usp=drive_link&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -324,7 +324,7 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 23/10</td>
+      <td>Cierre semana 02/06/25</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
@@ -333,15 +333,13 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
   </tbody>
 <table>
 
-***
+# 6. Uso de la aplicación
 
-# Uso de la aplicación
-
-## Video con la navegabilidad
+## 6.1 Video con la navegabilidad
 
 ![navegabilidad](https://github.com/user-attachments/assets/a015d503-896d-4abe-bda9-24800407577b)
 
-## Screens de activities
+## 6.2 Screens de activities
 
 <img src="https://github.com/user-attachments/assets/75e15b88-0d10-4d77-bcda-8243eeb60a74" alt="Productos" width="200"/>
 
@@ -353,7 +351,7 @@ El sistema "Tienda Full" será un producto diseñado para operar entorno nativo/
 
 <img src="https://github.com/user-attachments/assets/87677745-a2cf-4cf7-8ae6-989d296eb728" alt="Contacto" width="200"/>
 
-## Video funcional de la aplicación
+## 6.3 Video funcional de la aplicación
 
 https://www.youtube.com/watch?v=ZiOPJqgwPFM
 
